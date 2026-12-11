@@ -1,0 +1,6 @@
+{
+  "name": "SuaraNaskah — Studio Narasi Text-to-Speech",
+  "description": "Studio narasi Text-to-Speech berbasis adegan untuk skrip cerita 60 detik lengkap dengan arahan gaya suara, pratinjau timeline, dan ekspor audio WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
